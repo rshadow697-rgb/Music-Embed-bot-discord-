@@ -8,7 +8,7 @@ from PIL import Image
 from io import BytesIO
 import re
 
-TOKEN = "MTQ2NzQyMjUxMjI5OTI0NTc1Mw.GB9Fil.xIMG4Lcrje3X1t1paReuCqfzg4rweYDaOOp_-4"
+TOKEN = "Put da token here desu"
 
 intents = discord.Intents.default()
 intents.message_content = True
